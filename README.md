@@ -2,13 +2,19 @@
 
 This folder contains the source code for the SQL Basics codelab.
 
-# Introduction
+## Screenshots
+
+<p align="center">
+<img src="./res/Screenshot-2026-03-14-23.06.59.png" width="74%" alt="Android Mobile App Screen - SQL Example in Android Studio screen"/>
+</p>
+
+## Introduction
 
 The SQLBasics project is a single screen app that simply instantiates a Room database. Rather than interacting with the database through Kotlin code, you'll learn the fundamentals of SQL, including writing queries to get data, as well as how to insert and delete from a database.
 
 When the app is running, you'll be able to send SQL commands to the database via Android Studio's Database Inspector.
 
-# Pre-requisites
+## Pre-requisites
 * Experience navigating an Android Studio Project
 
 # Getting Started
